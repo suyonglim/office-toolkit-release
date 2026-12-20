@@ -38,7 +38,7 @@ Get-FileHash .\Office_Toolkit_setup_1.1.3_20261127.exe -Algorithm SHA256
 
 ## 문의
 
-이메일: yong8635@naver.com (사용 문의, 업무 사용 허락 요청, 오류 신고)
+이메일: support@theplansoft.com (사용 문의, 업무 사용 허락 요청, 오류 신고)
 
 ---
 
