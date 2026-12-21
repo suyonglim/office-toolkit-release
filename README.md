@@ -4,7 +4,7 @@ PowerPoint·PDF·Excel 문서 작업을 돕는 Windows용 도구 모음 **Office
 
 ## 설치
 
-1. 오른쪽 **Releases**에서 맨 위(Latest) 버전의 `Office_Toolkit_setup_<버전>_<날짜>.exe`를 받습니다.
+1. 오른쪽 **Releases**에서 맨 위(Latest) 버전의 `Office_Toolkit_setup_<버전>.exe`를 받습니다.
 2. 받은 파일을 실행하고 이용 조건에 동의한 뒤 설치합니다. 관리자 권한은 필요하지 않습니다.
 3. 설치 후에는 프로그램이 새 버전을 스스로 확인하고 알려 줍니다. 알림 창에서 업데이트를 고르면 받고, 설치하고, 다시 실행합니다.
 
@@ -15,7 +15,7 @@ PowerPoint·PDF·Excel 문서 작업을 돕는 Windows용 도구 모음 **Office
 설치 파일에 코드 서명이 없어서, 처음 받는 PC에서는 SmartScreen 경고가 뜰 수 있습니다. **추가 정보 → 실행**을 누르면 설치가 진행됩니다. 받은 파일이 원본과 같은지는 아래처럼 확인할 수 있습니다.
 
 ```powershell
-Get-FileHash .\Office_Toolkit_setup_1.1.3_20261127.exe -Algorithm SHA256
+Get-FileHash .\Office_Toolkit_setup_1.1.3.exe -Algorithm SHA256
 ```
 
 출력된 값이 해당 릴리스의 `latest.json`에 적힌 `sha256`과 같으면 원본입니다.
